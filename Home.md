@@ -10,10 +10,12 @@ stickc:
 ## FUTURE STATE
 Intention is to improve this code:
 
-- option to use the STICKC as a clock by displaying the current time against the coloured background. Will use the RTC on the stickc and update from and NTP server
+- option to use the STICKC as a clock by displaying the current time against the coloured background. Will use the RTC on the stickc and update from an NTP server
 
 - ability to set parameters such as WiFi credentials via a web page served by the stickc instead of using secrets.h
 
 - power saving features, such as ability to make screen go blank and have it reactivated by shaking the device or pressing a button
 
 - use the IR transmitter on stickc so that when I press the button on the stickc I can change my neighbours RGB lights to the current colour of cheerlights. (similar idea to "tv be gone")
+
+- make the display flash if and when the updates fail, effectively making the clock into a tool that alerts when your wifi network goes down.  
