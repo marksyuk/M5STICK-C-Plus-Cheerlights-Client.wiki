@@ -18,4 +18,4 @@ Intention is to improve this code:
 
 - use the IR transmitter on stickc so that when I press the button on the stickc I can change my neighbours RGB lights to the current colour of cheerlights. (similar idea to "tv be gone")
 
-- make the display flash if and when the updates fail, effectively making the clock into a tool that alerts when your wifi network goes down.  
+- make the display flash if and when the colour updates fail, effectively making the clock into a tool that alerts when your wifi network goes down.  
