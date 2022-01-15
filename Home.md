@@ -15,3 +15,5 @@ Intention is to improve this code:
 - ability to set parameters such as WiFi credentials via a web page served by the stickc instead of using secrets.h
 
 - power saving features, such as ability to make screen go blank and have it reactivated by shaking the device or pressing a button
+
+- use the IR transmitter on stickc so that when I press the button on the stickc I can change my neighbours RGB lights to the current colour of cheerlights. (similar idea to "tv be gone")
