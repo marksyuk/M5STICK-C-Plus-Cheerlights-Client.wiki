@@ -8,11 +8,9 @@ stickc:
 - displays the current cheerlights colour as a background colour for the screen on the stickc
 
 ## FUTURE STATE
-Intention is to improve this code:
+Intention is to ~~improve this code:~~ retire this project and modify CheerOrbs to handle M5STICK-C and then incorporate:
 
 - option to use the STICKC as a clock by displaying the current time against the coloured background. Will use the RTC on the stickc and update from an NTP server
-
-- ability to set parameters such as WiFi credentials via a web page served by the stickc instead of using secrets.h
 
 - power saving features, such as ability to make screen go blank and have it reactivated by shaking the device or pressing a button
 
