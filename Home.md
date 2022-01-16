@@ -8,7 +8,7 @@ stickc:
 - displays the current cheerlights colour as a background colour for the screen on the stickc
 
 ## FUTURE STATE
-Intention is to ~~improve this code:~~ retire this project and modify CheerOrbs to handle M5STICK-C and then incorporate:
+Intention is to ~~improve this code:~~ retire this project and modify [CheerOrbs](https://github.com/cheerlights/cheerorbs) to handle M5STICK-C and then incorporate:
 
 - option to use the STICKC as a clock by displaying the current time against the coloured background. Will use the RTC on the stickc and update from an NTP server
 
